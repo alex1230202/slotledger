@@ -1,0 +1,32 @@
+{
+  "example": "cttc-nr-multi-flow-qos-sched",
+  "options": [
+    "--enableOfdma=1",
+    "--enableQoSLcScheduler=1",
+    "--simTime=700ms",
+    "--enableQosTrafficTraces=0"
+  ],
+  "modes": {
+    "RR": {
+      "received_packets_by_synthetic_flow": [
+        290,
+        123,
+        182
+      ]
+    },
+    "PF": {
+      "received_packets_by_synthetic_flow": [
+        290,
+        123,
+        182
+      ]
+    },
+    "Qos": {
+      "received_packets_by_synthetic_flow": [
+        5,
+        269,
+        290
+      ]
+    }
+  }
+}

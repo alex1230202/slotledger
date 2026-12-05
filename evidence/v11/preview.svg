@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 358" role="img" aria-label="SlotLedger holdout, 220 and 360 metres">
+<title>SlotLedger · NLOS scheduling holdout</title>
+<rect width="960" height="358" rx="20" fill="#101e30"/>
+<g fill="#e9f3ff" font-family="system-ui,sans-serif">
+<text x="31" y="42" font-size="26" font-weight="700">SlotLedger / NLOS holdout</text>
+<text x="32" y="67" font-size="13" fill="#b7c9df">10 Mb/s per bulk UE · 10 ms deadline · 8 paired seeds per point</text>
+<rect x="32" y="89" width="430" height="245" rx="13" fill="#1c3048"/>
+<text x="46" y="117" font-size="15" font-weight="600">Real-time packets not delivered on time</text>
+<text x="46" y="141" font-size="12">220 m</text>
+<text x="46" y="160" font-size="11">PF</text>
+<rect x="106" y="151" width="46.35" height="10" rx="4" fill="#1f59a4"/>
+<text x="160.35" y="160" font-size="11">19.89%</text>
+<text x="46" y="177" font-size="11">AgePF</text>
+<rect x="106" y="168" width="6.27" height="10" rx="4" fill="#48c798"/>
+<text x="120.27" y="177" font-size="11">2.69%</text>
+<text x="46" y="194" font-size="11">CostPF</text>
+<rect x="106" y="185" width="11.98" height="10" rx="4" fill="#e88d65"/>
+<text x="125.98" y="194" font-size="11">5.14%</text>
+<text x="46" y="211" font-size="11">QoS</text>
+<rect x="106" y="202" width="5.81" height="10" rx="4" fill="#9261c6"/>
+<text x="119.81" y="211" font-size="11">2.49%</text>
+<text x="46" y="235" font-size="12">360 m</text>
+<text x="46" y="254" font-size="11">PF</text>
+<rect x="106" y="245" width="116.37" height="10" rx="4" fill="#1f59a4"/>
+<text x="230.37" y="254" font-size="11">49.94%</text>
+<text x="46" y="271" font-size="11">AgePF</text>
+<rect x="106" y="262" width="111.18" height="10" rx="4" fill="#48c798"/>
+<text x="225.18" y="271" font-size="11">47.72%</text>
+<text x="46" y="288" font-size="11">CostPF</text>
+<rect x="106" y="279" width="116.33" height="10" rx="4" fill="#e88d65"/>
+<text x="230.33" y="288" font-size="11">49.93%</text>
+<text x="46" y="305" font-size="11">QoS</text>
+<rect x="106" y="296" width="86.05" height="10" rx="4" fill="#9261c6"/>
+<text x="200.05" y="305" font-size="11">36.93%</text>
+<rect x="498" y="89" width="430" height="245" rx="13" fill="#1c3048"/>
+<text x="512" y="117" font-size="15" font-weight="600">Cell UDP goodput</text>
+<text x="512" y="141" font-size="12">220 m</text>
+<text x="512" y="160" font-size="11">PF</text>
+<rect x="572" y="151" width="167.13" height="10" rx="4" fill="#1f59a4"/>
+<text x="747.13" y="160" font-size="11">14.35 Mb/s</text>
+<text x="512" y="177" font-size="11">AgePF</text>
+<rect x="572" y="168" width="170.13" height="10" rx="4" fill="#48c798"/>
+<text x="750.13" y="177" font-size="11">14.60 Mb/s</text>
+<text x="512" y="194" font-size="11">CostPF</text>
+<rect x="572" y="185" width="169.25" height="10" rx="4" fill="#e88d65"/>
+<text x="749.25" y="194" font-size="11">14.53 Mb/s</text>
+<text x="512" y="211" font-size="11">QoS</text>
+<rect x="572" y="202" width="169.21" height="10" rx="4" fill="#9261c6"/>
+<text x="749.21" y="211" font-size="11">14.52 Mb/s</text>
+<text x="512" y="235" font-size="12">360 m</text>
+<text x="512" y="254" font-size="11">PF</text>
+<rect x="572" y="245" width="122.61" height="10" rx="4" fill="#1f59a4"/>
+<text x="702.61" y="254" font-size="11">10.52 Mb/s</text>
+<text x="512" y="271" font-size="11">AgePF</text>
+<rect x="572" y="262" width="92.12" height="10" rx="4" fill="#48c798"/>
+<text x="672.12" y="271" font-size="11">7.91 Mb/s</text>
+<text x="512" y="288" font-size="11">CostPF</text>
+<rect x="572" y="279" width="122.61" height="10" rx="4" fill="#e88d65"/>
+<text x="702.61" y="288" font-size="11">10.52 Mb/s</text>
+<text x="512" y="305" font-size="11">QoS</text>
+<rect x="572" y="296" width="91.48" height="10" rx="4" fill="#9261c6"/>
+<text x="671.48" y="305" font-size="11">7.85 Mb/s</text>
+</g></svg>

@@ -1,0 +1,339 @@
+{
+  "zero_strength_vs_pf_byte_identical": true,
+  "same_seed_repeat_byte_identical": true,
+  "candidate_changes_delivery_trace": true,
+  "paired_offered_traffic": true,
+  "rr_and_qos_smoke": true,
+  "observations": [
+    {
+      "mode": "PF",
+      "bulk": 6.0,
+      "seed": 19,
+      "edge": 220.0,
+      "burst": 8,
+      "strength": 0,
+      "condition": "LOS",
+      "offered_sha256": "ae37f2eb8bd5f9163f69c62aaed0cba7b0104d7e555928bfe66e64fec7e31334",
+      "flows": {
+        "bulk_near": {
+          "sent": 375,
+          "received": 375,
+          "on_time": 375,
+          "late": 0,
+          "undelivered": 0,
+          "goodput_mbps": 5.952,
+          "received_p95_ms": 4.983
+        },
+        "bulk_edge": {
+          "sent": 375,
+          "received": 375,
+          "on_time": 375,
+          "late": 0,
+          "undelivered": 0,
+          "goodput_mbps": 5.968,
+          "received_p95_ms": 4.27
+        },
+        "rt_near": {
+          "sent": 160,
+          "received": 160,
+          "on_time": 160,
+          "late": 0,
+          "undelivered": 0,
+          "goodput_mbps": 0.384,
+          "received_p95_ms": 4.024
+        },
+        "rt_edge": {
+          "sent": 160,
+          "received": 160,
+          "on_time": 160,
+          "late": 0,
+          "undelivered": 0,
+          "goodput_mbps": 0.384,
+          "received_p95_ms": 4.001
+        }
+      },
+      "rt_sent": 320,
+      "rt_miss": 0,
+      "rt_miss_pct": 0.0,
+      "rt_edge_miss_pct": 0.0,
+      "total_goodput_mbps": 12.688,
+      "edge_bulk_mbps": 5.968,
+      "bulk_fairness": 0.999998198282603
+    },
+    {
+      "mode": "AgePf",
+      "bulk": 6.0,
+      "seed": 19,
+      "edge": 220.0,
+      "burst": 8,
+      "strength": 0,
+      "condition": "LOS",
+      "offered_sha256": "ae37f2eb8bd5f9163f69c62aaed0cba7b0104d7e555928bfe66e64fec7e31334",
+      "flows": {
+        "bulk_near": {
+          "sent": 375,
+          "received": 375,
+          "on_time": 375,
+          "late": 0,
+          "undelivered": 0,
+          "goodput_mbps": 5.952,
+          "received_p95_ms": 4.983
+        },
+        "bulk_edge": {
+          "sent": 375,
+          "received": 375,
+          "on_time": 375,
+          "late": 0,
+          "undelivered": 0,
+          "goodput_mbps": 5.968,
+          "received_p95_ms": 4.27
+        },
+        "rt_near": {
+          "sent": 160,
+          "received": 160,
+          "on_time": 160,
+          "late": 0,
+          "undelivered": 0,
+          "goodput_mbps": 0.384,
+          "received_p95_ms": 4.024
+        },
+        "rt_edge": {
+          "sent": 160,
+          "received": 160,
+          "on_time": 160,
+          "late": 0,
+          "undelivered": 0,
+          "goodput_mbps": 0.384,
+          "received_p95_ms": 4.001
+        }
+      },
+      "rt_sent": 320,
+      "rt_miss": 0,
+      "rt_miss_pct": 0.0,
+      "rt_edge_miss_pct": 0.0,
+      "total_goodput_mbps": 12.688,
+      "edge_bulk_mbps": 5.968,
+      "bulk_fairness": 0.999998198282603
+    },
+    {
+      "mode": "AgePf",
+      "bulk": 6.0,
+      "seed": 19,
+      "edge": 220.0,
+      "burst": 8,
+      "strength": 16,
+      "condition": "LOS",
+      "offered_sha256": "ae37f2eb8bd5f9163f69c62aaed0cba7b0104d7e555928bfe66e64fec7e31334",
+      "flows": {
+        "bulk_near": {
+          "sent": 375,
+          "received": 375,
+          "on_time": 375,
+          "late": 0,
+          "undelivered": 0,
+          "goodput_mbps": 5.952,
+          "received_p95_ms": 4.983
+        },
+        "bulk_edge": {
+          "sent": 375,
+          "received": 375,
+          "on_time": 375,
+          "late": 0,
+          "undelivered": 0,
+          "goodput_mbps": 5.968,
+          "received_p95_ms": 4.27
+        },
+        "rt_near": {
+          "sent": 160,
+          "received": 160,
+          "on_time": 160,
+          "late": 0,
+          "undelivered": 0,
+          "goodput_mbps": 0.384,
+          "received_p95_ms": 4.024
+        },
+        "rt_edge": {
+          "sent": 160,
+          "received": 160,
+          "on_time": 160,
+          "late": 0,
+          "undelivered": 0,
+          "goodput_mbps": 0.384,
+          "received_p95_ms": 4.001
+        }
+      },
+      "rt_sent": 320,
+      "rt_miss": 0,
+      "rt_miss_pct": 0.0,
+      "rt_edge_miss_pct": 0.0,
+      "total_goodput_mbps": 12.688,
+      "edge_bulk_mbps": 5.968,
+      "bulk_fairness": 0.999998198282603
+    },
+    {
+      "mode": "AgePf",
+      "bulk": 6.0,
+      "seed": 19,
+      "edge": 220.0,
+      "burst": 8,
+      "strength": 16,
+      "condition": "LOS",
+      "offered_sha256": "ae37f2eb8bd5f9163f69c62aaed0cba7b0104d7e555928bfe66e64fec7e31334",
+      "flows": {
+        "bulk_near": {
+          "sent": 375,
+          "received": 375,
+          "on_time": 375,
+          "late": 0,
+          "undelivered": 0,
+          "goodput_mbps": 5.952,
+          "received_p95_ms": 4.983
+        },
+        "bulk_edge": {
+          "sent": 375,
+          "received": 375,
+          "on_time": 375,
+          "late": 0,
+          "undelivered": 0,
+          "goodput_mbps": 5.968,
+          "received_p95_ms": 4.27
+        },
+        "rt_near": {
+          "sent": 160,
+          "received": 160,
+          "on_time": 160,
+          "late": 0,
+          "undelivered": 0,
+          "goodput_mbps": 0.384,
+          "received_p95_ms": 4.024
+        },
+        "rt_edge": {
+          "sent": 160,
+          "received": 160,
+          "on_time": 160,
+          "late": 0,
+          "undelivered": 0,
+          "goodput_mbps": 0.384,
+          "received_p95_ms": 4.001
+        }
+      },
+      "rt_sent": 320,
+      "rt_miss": 0,
+      "rt_miss_pct": 0.0,
+      "rt_edge_miss_pct": 0.0,
+      "total_goodput_mbps": 12.688,
+      "edge_bulk_mbps": 5.968,
+      "bulk_fairness": 0.999998198282603
+    },
+    {
+      "mode": "RR",
+      "bulk": 6.0,
+      "seed": 19,
+      "edge": 220.0,
+      "burst": 8,
+      "strength": 0,
+      "condition": "LOS",
+      "offered_sha256": "ae37f2eb8bd5f9163f69c62aaed0cba7b0104d7e555928bfe66e64fec7e31334",
+      "flows": {
+        "bulk_near": {
+          "sent": 375,
+          "received": 375,
+          "on_time": 375,
+          "late": 0,
+          "undelivered": 0,
+          "goodput_mbps": 5.952,
+          "received_p95_ms": 4.983
+        },
+        "bulk_edge": {
+          "sent": 375,
+          "received": 375,
+          "on_time": 375,
+          "late": 0,
+          "undelivered": 0,
+          "goodput_mbps": 5.968,
+          "received_p95_ms": 4.67
+        },
+        "rt_near": {
+          "sent": 160,
+          "received": 160,
+          "on_time": 160,
+          "late": 0,
+          "undelivered": 0,
+          "goodput_mbps": 0.384,
+          "received_p95_ms": 4.024
+        },
+        "rt_edge": {
+          "sent": 160,
+          "received": 160,
+          "on_time": 160,
+          "late": 0,
+          "undelivered": 0,
+          "goodput_mbps": 0.384,
+          "received_p95_ms": 4.001
+        }
+      },
+      "rt_sent": 320,
+      "rt_miss": 0,
+      "rt_miss_pct": 0.0,
+      "rt_edge_miss_pct": 0.0,
+      "total_goodput_mbps": 12.688,
+      "edge_bulk_mbps": 5.968,
+      "bulk_fairness": 0.999998198282603
+    },
+    {
+      "mode": "Qos",
+      "bulk": 6.0,
+      "seed": 19,
+      "edge": 220.0,
+      "burst": 8,
+      "strength": 0,
+      "condition": "LOS",
+      "offered_sha256": "ae37f2eb8bd5f9163f69c62aaed0cba7b0104d7e555928bfe66e64fec7e31334",
+      "flows": {
+        "bulk_near": {
+          "sent": 375,
+          "received": 375,
+          "on_time": 375,
+          "late": 0,
+          "undelivered": 0,
+          "goodput_mbps": 5.952,
+          "received_p95_ms": 4.983
+        },
+        "bulk_edge": {
+          "sent": 375,
+          "received": 375,
+          "on_time": 375,
+          "late": 0,
+          "undelivered": 0,
+          "goodput_mbps": 5.968,
+          "received_p95_ms": 4.67
+        },
+        "rt_near": {
+          "sent": 160,
+          "received": 160,
+          "on_time": 160,
+          "late": 0,
+          "undelivered": 0,
+          "goodput_mbps": 0.384,
+          "received_p95_ms": 4.024
+        },
+        "rt_edge": {
+          "sent": 160,
+          "received": 160,
+          "on_time": 160,
+          "late": 0,
+          "undelivered": 0,
+          "goodput_mbps": 0.384,
+          "received_p95_ms": 4.001
+        }
+      },
+      "rt_sent": 320,
+      "rt_miss": 0,
+      "rt_miss_pct": 0.0,
+      "rt_edge_miss_pct": 0.0,
+      "total_goodput_mbps": 12.688,
+      "edge_bulk_mbps": 5.968,
+      "bulk_fairness": 0.999998198282603
+    }
+  ]
+}
